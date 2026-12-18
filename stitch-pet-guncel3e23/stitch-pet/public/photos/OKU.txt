@@ -1,0 +1,1 @@
+Fotoğraflarını bu klasöre at, sonra src/config.js içinde adını yaz.
